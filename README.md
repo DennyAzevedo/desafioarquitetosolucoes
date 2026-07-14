@@ -504,7 +504,8 @@ A proposta busca responder ao problema apresentado sem introduzir hipóteses ou 
 │   │
 │   └── apresentacao/
 │       ├── briefing-notebooklm-apresentacao-case-itau.md
-│       └── prompt-notebooklm-case-itau.md
+│       ├── prompt-notebooklm-case-itau.md
+│       └── apresentacao-case-itau.pdf
 
 ```
 
@@ -599,15 +600,15 @@ Para compreender a proposta de forma progressiva:
 
 # Principais trade-offs
 
-| Decisão | Benefício | Trade-off |
-|---|---|---|
-| Novo sistema de limites | Independência operacional do legado | Necessidade de sincronização |
-| API Gateway | Desacoplamento dos canais | Novo componente crítico de entrada |
-| Integração assíncrona | Disponibilidade e proteção do legado | Consistência eventual |
-| Banco relacional | Transações e controle de concorrência | Necessidade de dimensionamento cuidadoso |
-| Amazon SQS | Buffer e desacoplamento | Idempotência e monitoramento de backlog |
-| Amazon ECS + AWS Fargate | Menor carga operacional | Dependência do ecossistema AWS |
-| Coexistência com o legado | Escopo e risco controlados | Necessidade de reconciliação |
+| Decisão                   | Benefício                             | Trade-off                                |
+| ------------------------- | ------------------------------------- | ---------------------------------------- |
+| Novo sistema de limites   | Independência operacional do legado   | Necessidade de sincronização             |
+| API Gateway               | Desacoplamento dos canais             | Novo componente crítico de entrada       |
+| Integração assíncrona     | Disponibilidade e proteção do legado  | Consistência eventual                    |
+| Banco relacional          | Transações e controle de concorrência | Necessidade de dimensionamento cuidadoso |
+| Amazon SQS                | Buffer e desacoplamento               | Idempotência e monitoramento de backlog  |
+| Amazon ECS + AWS Fargate  | Menor carga operacional               | Dependência do ecossistema AWS           |
+| Coexistência com o legado | Escopo e risco controlados            | Necessidade de reconciliação             |
 
 ---
 
